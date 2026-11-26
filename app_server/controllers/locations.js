@@ -9,7 +9,7 @@ const apiOptions = {
 };
 
 if (process.env.NODE_ENV === 'production') {
-  apiOptions.server = 'https://loc8r-api-fpaz.onrender.com/';
+  apiOptions.server = 'https://loc8r-ysi-24.onrender.com';
 }
 
 
